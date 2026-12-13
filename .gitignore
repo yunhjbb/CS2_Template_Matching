@@ -1,0 +1,13 @@
+/.venv
+/.venv-data
+/runspace/
+/benchmark/generate_workload/spike_generator/dandi_data/
+/benchmark/generate_workload/spike_generator/spiking_data/
+__pycache__/
+build/
+*.py[cod]
+*.so
+*.o
+*.log
+*.nsys-rep
+*.ncu-rep

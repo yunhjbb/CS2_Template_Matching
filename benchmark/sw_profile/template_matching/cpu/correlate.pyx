@@ -13,7 +13,7 @@ from libc.stdlib cimport malloc, free
 
 from libc.stdio cimport printf
 
-from libc.math cimport sqrt
+from libc.math cimport NAN, sqrt
 cimport openmp
 
 cdef void vector_pcc(float [:] c1,
@@ -33,7 +33,7 @@ cdef void vector_pcc(float [:] c1,
 
     cdef int temp_idx
 
-    if t_shift > 0:
+    if t_shift >= 0:
         for temp_idx in prange(num_templates, nogil=True, num_threads = num_threads):
             t1 = (c1[temp_idx] * S1[temp_idx] - c2[temp_idx] * S2[0])
             t1 = t1 ** 2
@@ -41,8 +41,10 @@ cdef void vector_pcc(float [:] c1,
             t3 = S2[0] ** 2
             t2 = t2 - t3
             t2 = c3[temp_idx] * t2
-            t1 = t1 / t2
-            corr[temp_idx,t_shift] = t1
+            if t2 > 0:
+                corr[temp_idx,t_shift] = t1 / t2
+            else:
+                corr[temp_idx,t_shift] = NAN
 
 cdef void calc_S23(unsigned int [:,:] spike_hist,
                    unsigned int [:] S2,

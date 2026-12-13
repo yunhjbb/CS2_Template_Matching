@@ -68,7 +68,7 @@ def template_matching_cpu(spike_per_ts, temp_mat_list, bin_width, temp_to_use, s
     c2 = np.array(c2, dtype=np.float32)
     c3 = np.array(c3, dtype=np.float32)
 
-    S1 = np.zeros(template_width, dtype=np.uint)
+    S1 = np.zeros(num_templates, dtype=np.uint)
     S2 = np.zeros(1, dtype=np.uint32)
     S3 = np.zeros(1, dtype=np.uint32)
 
@@ -267,7 +267,7 @@ if __name__ == '__main__':
                     generated_temps[cell * duplicate_num + dup_id, :] = temp_list
 
             new_temp_mat_list.append(generated_temps)
-    del generated_temps
+        del generated_temps
     original_cell_num = cell_num
     cell_num = cell_num * duplicate_num
 

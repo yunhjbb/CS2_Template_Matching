@@ -1,0 +1,3 @@
+variant,lts__t_sectors_op_read.sum,dram__bytes_read.sum
+sparse_fused_scan_tiled_original_layout,44984995,4606176
+sparse_fused_scan_tiled,7000327,4530400

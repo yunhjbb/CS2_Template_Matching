@@ -1,0 +1,5 @@
+variant,samples,prepare_host_us,graph_launch_us,stream_sync_us,device_kernels_us,device_score_us,device_spmm_us,device_h2d_us,device_schedule_us,h2d_bytes,h2d_copies,prep_to_sync_complete_us
+cusparse_graph,1001,69.936,119.396,25.636,38.016,5.984,30.592,1.408,44.451,284,3,249.824
+dense_graph,1001,25.967,109.868,12.551,23.168,21.728,0.0,0.48,56.695,260,1,187.413
+packed_sparse_graph,1001,67.116,104.145,12.19,10.368,8.928,0.0,0.928,46.489,24,2,208.4
+sparse_graph,1001,25.026,93.01,11.762,12.736,11.296,0.0,0.48,43.645,260,1,149.982

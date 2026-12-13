@@ -1,0 +1,5 @@
+case,variant,repeats,median_ms,min_ms,max_ms,scores,max_abs_error
+bin5_original,neurolobe_cpu,12,278.481904,264.527707,292.670745,16016,4.699992413488563e-10
+bin5_original,neurolobe_gpu,12,67.172818,66.806696,67.646791,16016,0.0
+bin5_keep25_seed0,neurolobe_cpu,12,80.602273,79.785545,81.051599,16016,1.5702937149371377e-10
+bin5_keep25_seed0,neurolobe_gpu,12,66.83616950000001,66.797216,66.975291,16016,0.0

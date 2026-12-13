@@ -1,0 +1,13 @@
+bin_ms,case,backend,variant,cached_template,one_time_setup_ms,median_input_to_scores_ms
+5,original,cpu,dot_fft_4,False,0,54.47240348439664
+5,original,cpu,dot_fft_4,True,30.86657903622836,9.617158502805978
+5,keep25_seed0,cpu,dot_fft_4,False,0,53.92558244057
+5,keep25_seed0,cpu,dot_fft_4,True,30.86657903622836,9.557738492731005
+25,original,cpu,dot_blas_2,False,0,4.326545516960323
+25,original,cpu,dot_blas_2,True,0.6811099592596292,3.5986010334454477
+25,keep25_seed0,cpu,dot_blas_2,False,0,4.305006063077599
+25,keep25_seed0,cpu,dot_blas_2,True,0.6811099592596292,3.6006519803777337
+250,original,cpu,dot_blas_4,False,0,0.4383085179142654
+250,original,cpu,dot_blas_4,True,0.10995101183652878,0.3289650776423514
+250,keep25_seed0,cpu,dot_blas_4,False,0,0.43780356645584106
+250,keep25_seed0,cpu,dot_blas_4,True,0.10995101183652878,0.3286955179646611
